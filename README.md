@@ -4,14 +4,14 @@
 
 ### Free all-in-one video downloader, HLS / m3u8 stream saver, torrent client, private browser, ad blocker and VPN for Android
 
-[![Download APK](https://img.shields.io/github/v/release/hya0055/BH-Downloader?label=Download%20APK&style=for-the-badge&color=2f6fed)](https://github.com/hya0055/BH-Downloader/releases/latest)
+[![Download APK](https://img.shields.io/github/v/release/hf0055/BH-Downloader?label=Download%20APK&style=for-the-badge&color=2f6fed)](https://github.com/hf0055/BH-Downloader/releases/latest)
 ![Android 10+](https://img.shields.io/badge/Android-10%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)
 ![arm64](https://img.shields.io/badge/CPU-arm64-555?style=for-the-badge)
 ![Price: free](https://img.shields.io/badge/Price-Free-ff4f8b?style=for-the-badge)
 
 **Download videos, music, files and torrents on Android: YouTube and 1,800+ sites, any web player (HLS / m3u8 / TS / DASH), 4K / 1080p / 720p or MP3, subtitles in any language, playlists, live streams. Free, no account, no sign-up.**
 
-[**⬇ Download the latest APK**](https://github.com/hya0055/BH-Downloader/releases/latest) · [What's new](CHANGELOG.md) · [Screenshots](#screenshots) · [FAQ](#faq)
+[**⬇ Download the latest APK**](https://github.com/hf0055/BH-Downloader/releases/latest) · [What's new](CHANGELOG.md) · [Screenshots](#screenshots) · [FAQ](#faq)
 
 </div>
 
@@ -120,7 +120,7 @@ Many sites play video through a web player (hls.js, video.js, JW Player…) with
 
 ## Install
 
-1. Open the [**latest release**](https://github.com/hya0055/BH-Downloader/releases/latest) on your phone and download `BH-Downloader-Android-<version>.apk`.
+1. Open the [**latest release**](https://github.com/hf0055/BH-Downloader/releases/latest) on your phone and download `BH-Downloader-Android-<version>.apk`.
 2. Open the file. If Android asks, allow **Install unknown apps** for your browser or file manager.
 3. Open BH Downloader and allow **notifications** (to see download progress).
 4. Share a link to **"Download with BH"**, or open the **Browser** in the menu and tap **Download** on any video.
@@ -171,7 +171,7 @@ No. This page hosts the app (APK releases), the change log and screenshots.
 
 ## Report a problem or ask for a feature
 
-Open an [issue](https://github.com/hya0055/BH-Downloader/issues) and include the BH version (menu → Settings, at the bottom), your Android version and the link that failed.
+Open an [issue](https://github.com/hf0055/BH-Downloader/issues) and include the BH version (menu → Settings, at the bottom), your Android version and the link that failed.
 
 ---
 
@@ -183,7 +183,7 @@ BH Downloader is a tool. Download only content you own, content that is free to 
 
 <div align="center">
 
-**BH Downloader** · created by **[HY0055](https://github.com/hya0055)**
+**BH Downloader** · created by **[HF0055](https://github.com/hf0055)**
 
 If BH helps you, ⭐ star this page and share it with a friend.
 
