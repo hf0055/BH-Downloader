@@ -1,5 +1,24 @@
 # What's new in BH Downloader
 
+## 1.5.1 (December 2026)
+
+### New
+- **Older phones supported**: a second APK (`-legacy`) for **Android 7, 8 and 9** and **32-bit phones**. The in-app updater picks the right file for each phone.
+- **New Nearby Share**:
+  - an **On/Off** switch (Off hides the phone completely);
+  - the **QR code opens a page in any browser**, so phones and PCs without BH can send files and messages to you and download files you share;
+  - **copy buttons** for the IP, the code and the link, and the four connect actions in one row;
+  - faster device finding: it announces several times, checks the list and scans the Wi-Fi by itself when nothing is found.
+
+### Improved
+- **Faster YouTube analysis**: YouTube's player data is cached instead of being fetched and solved again for every video, and the unneeded HLS list is skipped. Errors (private or removed videos) show at once.
+- Streaming sites: addresses that are not real video streams are skipped quickly.
+
+### Removed
+- **Root mode** (hosts file). Phones that used it get a one-time **Remove** button to restore the normal hosts file.
+- A site-specific reader for an unlicensed movie service.
+
+
 ## 1.5.0 (November 2026)
 
 ### New

@@ -5,8 +5,8 @@
 ### Free all-in-one video downloader, HLS / m3u8 stream saver, torrent client, private browser, ad blocker and VPN for Android
 
 [![Download APK](https://img.shields.io/github/v/release/hf0055/BH-Downloader?label=Download%20APK&style=for-the-badge&color=2f6fed)](https://github.com/hf0055/BH-Downloader/releases/latest)
-![Android 10+](https://img.shields.io/badge/Android-10%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)
-![arm64](https://img.shields.io/badge/CPU-arm64-555?style=for-the-badge)
+![Android 7+](https://img.shields.io/badge/Android-7%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)
+![32 and 64-bit](https://img.shields.io/badge/CPU-32%20%26%2064--bit-555?style=for-the-badge)
 ![Price: free](https://img.shields.io/badge/Price-Free-ff4f8b?style=for-the-badge)
 
 **Download videos, music, files and torrents on Android: YouTube and 1,800+ sites, any web player (HLS / m3u8 / TS / DASH), 4K / 1080p / 720p or MP3, subtitles in any language, playlists, live streams. Free, no account, no sign-up.**
@@ -29,7 +29,7 @@ Most Android downloaders do one thing. BH Downloader puts everything in one ligh
 | 💬 **Subtitles** | Every language the site has, plus automatic / translated ones, saved as `.srt` next to the video |
 | 🧲 **Torrent client** | Magnet links and `.torrent` files, with DHT, trackers and peer exchange |
 | 🌐 **Private browser** | Tabs, incognito, sleeping tabs, full-screen video, a **Download** button on every video |
-| 🛡️ **Ad blocker** | 14 open block lists in the browser, phone-wide DNS blocking, and hosts-file mode on rooted phones |
+| 🛡️ **Ad blocker** | 14 open block lists in the browser and phone-wide DNS blocking for every app |
 | 🔐 **VPN** | V2Ray (VMess / VLESS / Trojan / Shadowsocks), WireGuard, SSH, HTTP / SOCKS proxies, subscriptions |
 | 📲 **Nearby Share** | Send files and messages to a PC or another phone on the same Wi-Fi (LocalSend protocol) |
 | 🔄 **Auto-update** | The app updates itself from this page; the download engine (yt-dlp) keeps itself fresh |
@@ -47,7 +47,7 @@ Most Android downloaders do one thing. BH Downloader puts everything in one ligh
 - **Live streams**: record a live stream and stop whenever you like; what was recorded is saved.
 - **Skip the choice**: optional, start in your default quality straight away.
 
-### 📡 HLS / m3u8 / TS stream downloader (movie and video sites)
+### 📡 HLS / m3u8 / TS stream downloader (any web video player)
 Many sites play video through a web player (hls.js, video.js, JW Player…) without a download button, often inside an iframe and from addresses without `.m3u8` in them. BH recognises the stream by its **content**, not its address, and has **its own HLS engine**:
 - Every quality of the stream as **MP4** (pieces joined and converted) **or TS** (the stream exactly as it is).
 - **File size for each quality**: exact when the server gives it, otherwise measured on pieces across the whole video and worked out from the **duration**. You always get a download option.
@@ -84,7 +84,6 @@ Many sites play video through a web player (hls.js, video.js, JW Player…) with
 ### 🛡️ Ad blocker and VPN
 - **14 open block lists**: AdAway, StevenBlack, Peter Lowe, MVPS, AdGuard DNS, HaGeZi Pro, OISD big, EasyList, EasyPrivacy, AdGuard Mobile Ads, uBlock filters.
 - **Phone-wide DNS ad blocker** for every app (choose all apps or only some).
-- **Root mode** (Magisk / KernelSU "Systemless hosts"): the lists go into the hosts file, with no VPN slot used.
 - **VPN**: V2Ray (VMess, VLESS, Trojan, Shadowsocks via Xray-core), WireGuard, SSH tunnels, HTTP / SOCKS, subscriptions with automatic refresh and a ping test.
 
 ### ⚡ Light and fast
@@ -120,12 +119,14 @@ Many sites play video through a web player (hls.js, video.js, JW Player…) with
 
 ## Install
 
-1. Open the [**latest release**](https://github.com/hf0055/BH-Downloader/releases/latest) on your phone and download `BH-Downloader-Android-<version>.apk`.
+1. Open the [**latest release**](https://github.com/hf0055/BH-Downloader/releases/latest) on your phone and download the right file:
+   - `BH-Downloader-Android-<version>.apk`: **Android 10 or newer** (most phones), smaller download
+   - `BH-Downloader-Android-<version>-legacy.apk`: **Android 7, 8 or 9**, or older 32-bit phones
 2. Open the file. If Android asks, allow **Install unknown apps** for your browser or file manager.
 3. Open BH Downloader and allow **notifications** (to see download progress).
 4. Share a link to **"Download with BH"**, or open the **Browser** in the menu and tap **Download** on any video.
 
-**Requirements:** Android 10 or newer, a 64-bit (arm64) phone, which covers almost every phone from the last 6+ years.
+**Requirements:** Android 7.0 or newer. On Android 7–9 and 32-bit phones everything works except the V2Ray / SSH VPN types (use WireGuard there).
 
 **Updates:** BH checks this page by itself (at most twice a day) and asks before downloading a new version. You can also tap *Check for updates* in the menu.
 
@@ -161,8 +162,11 @@ In `Download/BH Downloader/` on your phone, sorted into Video, Music, Documents,
 **A YouTube video stopped working. What do I do?**
 Nothing: when a site changes, BH updates its download engine (yt-dlp) by itself and tries again. You can also tap *Settings → Download engine → Update now*.
 
-**Does BH work without root?**
-Yes. Root is only needed for the optional hosts-file ad-blocking mode.
+**Does BH need root?**
+No. Everything works on a normal phone, no root needed.
+
+**Which APK do I download?**
+Android 10 or newer: the normal APK. Android 7, 8 or 9, or an old 32-bit phone: the `-legacy` APK. Not sure? Settings → About phone shows your Android version.
 
 **Is the source code available?**
 No. This page hosts the app (APK releases), the change log and screenshots.
@@ -172,6 +176,12 @@ No. This page hosts the app (APK releases), the change log and screenshots.
 ## Report a problem or ask for a feature
 
 Open an [issue](https://github.com/hf0055/BH-Downloader/issues) and include the BH version (menu → Settings, at the bottom), your Android version and the link that failed.
+
+---
+
+## Privacy
+
+No account, and your downloads and history stay on your phone. Read the full [privacy policy](PRIVACY.md).
 
 ---
 
