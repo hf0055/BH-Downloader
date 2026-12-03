@@ -121,7 +121,7 @@ Many sites play video through a web player (hls.js, video.js, JW Player…) with
 
 1. Open the [**latest release**](https://github.com/hf0055/BH-Downloader/releases/latest) on your phone and download the right file:
    - `BH-Downloader-Android-<version>.apk`: **Android 10 or newer** (most phones), smaller download
-   - `BH-Downloader-Android-<version>-legacy.apk`: **Android 7, 8 or 9**, or older 32-bit phones
+   - `BH-Downloader-Android-legacy-<version>.apk`: **Android 7, 8 or 9**, or older 32-bit phones
 2. Open the file. If Android asks, allow **Install unknown apps** for your browser or file manager.
 3. Open BH Downloader and allow **notifications** (to see download progress).
 4. Share a link to **"Download with BH"**, or open the **Browser** in the menu and tap **Download** on any video.
@@ -166,7 +166,7 @@ Nothing: when a site changes, BH updates its download engine (yt-dlp) by itself 
 No. Everything works on a normal phone, no root needed.
 
 **Which APK do I download?**
-Android 10 or newer: the normal APK. Android 7, 8 or 9, or an old 32-bit phone: the `-legacy` APK. Not sure? Settings → About phone shows your Android version.
+Android 10 or newer: the normal APK. Android 7, 8 or 9, or an old 32-bit phone: the `legacy` APK. Not sure? Settings → About phone shows your Android version.
 
 **Is the source code available?**
 No. This page hosts the app (APK releases), the change log and screenshots.

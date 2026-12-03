@@ -3,7 +3,7 @@
 ## 1.5.1 (December 2026)
 
 ### New
-- **Older phones supported**: a second APK (`-legacy`) for **Android 7, 8 and 9** and **32-bit phones**. The in-app updater picks the right file for each phone.
+- **Older phones supported**: a second APK (`legacy`) for **Android 7, 8 and 9** and **32-bit phones**. The in-app updater picks the right file for each phone.
 - **New Nearby Share**:
   - an **On/Off** switch (Off hides the phone completely);
   - the **QR code opens a page in any browser**, so phones and PCs without BH can send files and messages to you and download files you share;
