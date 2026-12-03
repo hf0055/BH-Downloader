@@ -169,6 +169,12 @@ No. This page hosts the app (APK releases), the change log and screenshots.
 
 ---
 
+## Report a problem or ask for a feature
+
+Open an [issue](https://github.com/hya0055/BH-Downloader/issues) and include the BH version (menu → Settings, at the bottom), your Android version and the link that failed.
+
+---
+
 ## Please download responsibly
 
 BH Downloader is a tool. Download only content you own, content that is free to download, or content you have permission to save. Respect the copyright and the terms of the sites you use. DRM-protected content is not supported.
